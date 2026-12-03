@@ -19,3 +19,5 @@ $pure-output Return a JSON object with "status" set to "ok".
 ```
 
 The response is `{"status":"ok"}`.
+
+If you ask the skill to convert a customer list to CSV without supplying the list, the response is a JSON error such as `{"error":"Missing required input: the customer list to convert."}`.
