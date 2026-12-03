@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pure Output"
+  short_description: "Return raw output for automated processing"
+  default_prompt: 'Use $pure-output to return a JSON object with "status" set to "ok".'
